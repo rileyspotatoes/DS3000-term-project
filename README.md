@@ -90,7 +90,7 @@ To reproduce the project:
 6. Verify that the runtime package versions match those described in requirements.txt
 7. Execute the notebook in order
 
-8. ## Required Artifacts
+## Required Artifacts
 
 The following artifacts must be preserved for reproducibility:
 
