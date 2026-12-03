@@ -1,12 +1,11 @@
-numpy==VERSION
-pandas==VERSION
-scikit-learn==VERSION
-xgboost==VERSION
-torch==VERSION
-joblib==VERSION
-matplotlib==VERSION
-seaborn==VERSION
-liac-arff==VERSION
-ipython==VERSION
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+xgboost==3.4.1
+torch==2.14.1 (+CPU)
+joblib==1.6.0
+matplotlib==3.10.0
+seaborn==0.13.2
+ipython==7.34.0
 
 #FIGURE THIS OUT
