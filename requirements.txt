@@ -1,0 +1,12 @@
+numpy==VERSION
+pandas==VERSION
+scikit-learn==VERSION
+xgboost==VERSION
+torch==VERSION
+joblib==VERSION
+matplotlib==VERSION
+seaborn==VERSION
+liac-arff==VERSION
+ipython==VERSION
+
+#FIGURE THIS OUT
