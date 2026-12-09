@@ -72,7 +72,7 @@ Stage 3 sensitivity experiments use training and validation data. Original Stage
 | PyTorch MLP | 0.3720 | 0.3736 |
 | Tuned Random Forest | 0.3577 | 0.3719 |
 
-Additional validation experiments achieved a Macro-F1 of 0.3941 using Macro-F1-based MLP checkpoint selection and demonstrated a 16.8% reduction in MLP parameter count through drug-feature ablation. An approximate measured runtime of XX min, XX seconds was observed. 
+Additional validation experiments achieved a Macro-F1 of 0.3941 using Macro-F1-based MLP checkpoint selection and demonstrated a 16.8% reduction in MLP parameter count through drug-feature ablation. An approximate measured runtime of 8 min, 30 seconds was observed; results may very based on connection speed and available hardware specifications. 
 
 These experimental configurations were not included in the final test comparison.
 
