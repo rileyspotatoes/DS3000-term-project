@@ -2,9 +2,9 @@
 
 ## Overview
 
-This project investigates the application of supervised multiclass machine learning programs to predict the classification of injury severity based on individual- and crash-level information.
+This project investigates the application of supervised multiclass machine learning models to predict the classification of injury severity based on individual- and crash-level information.
 
-The primary objectives are to compare different model architectures and algorithms under consistent evaluation procedures, while addressing class imabalances and potential leakage. 
+The primary objectives are to compare different model architectures and algorithms under consistent evaluation procedures, while addressing class imbalances and potential leakage. 
 
 ## Dataset
 
@@ -28,7 +28,7 @@ Dataset download and placement instructions are provided in `/README.md`.
 - Handle missing values and sentinel code conventions
 - Preprocess both numerically and categorically
 - Frozen & stratified train/validation/test split
-- Models include; Dummy Classifier, Logistic Regression, and KNN
+- Models include: Dummy Classifier, Logistic Regression, and KNN
 
 ### Stage 2 - Higher Level Models
 
@@ -48,7 +48,7 @@ Dataset download and placement instructions are provided in `/README.md`.
 - MLP early stopping optimization
 - MLP feature reduction & class-weight sensitivity
 - Final test comparison
-- Robustness &failure analysis
+- Robustness & failure analysis
 
 ## Evaluation Methodology
 
@@ -60,7 +60,7 @@ All principal models use the same frozen and stratified dataset split w/ random 
 | Validation | 18,599 | 20% |
 | Testing | 18,599 | 20% |
 
-Macro-F1 is the primary evaluation metric used to to significatn class imbalances, additional metrics include accuracy, weighted F1, macro-recall, and one-vs-rest ROC-AUC
+Macro-F1 is the primary evaluation metric used due to significant class imbalances, additional metrics include accuracy, weighted F1, macro-recall, and one-vs-rest ROC-AUC
 
 Stage 3 sensitivity experiments use training and validation data. Original Stage 2 finalist (XGBoost) remains locked for final test evaluations. 
 
@@ -72,7 +72,7 @@ Stage 3 sensitivity experiments use training and validation data. Original Stage
 | PyTorch MLP | 0.3720 | 0.3736 |
 | Tuned Random Forest | 0.3577 | 0.3719 |
 
-Additional validation experiments achieved a Macro-F1 of 0.3941 using Macro-F1-based MLP checkpoint selection and demonstrated a 16.8% reduction in MLP parameter count through drug-feature ablation.
+Additional validation experiments achieved a Macro-F1 of 0.3941 using Macro-F1-based MLP checkpoint selection and demonstrated a 16.8% reduction in MLP parameter count through drug-feature ablation. An approximate measured runtime of XX min, XX seconds was observed. 
 
 These experimental configurations were not included in the final test comparison.
 
@@ -83,12 +83,14 @@ The project was developed with Python in Google Colab, with CPU-based model trai
 To reproduce the project:
 
 1. Open the project notebook in Google Colab
-2. Mount the Google Drive using initial notebook code cell
-3. Download and place the dataset as described in '/README.md'
-4. Ensure the original frozen split and saved model artifacts are available
-5. Configure the dataset path and BASE directory to match local project location
-6. Verify that the runtime package versions match those described in requirements.txt
-7. Execute the notebook in order
+2. Import requirements via <br>
+  pip install -r requirements.txt
+3. Mount the Google Drive using initial notebook code cell
+4. Download and place the dataset as described in '/README.md'
+5. Ensure the original frozen split and saved model artifacts are available
+6. Configure the dataset path and BASE directory to match local project location
+7. Verify that the runtime package versions match those described in requirements.txt
+8. Execute the notebook in order
 
 ## Required Artifacts
 
@@ -128,7 +130,7 @@ The full notebook runtime depends on the available computational resources. Full
 
 ## Contributions
 
-Individual contributions are documented in the notebook and Github commit history
+Individual contributions are documented in the notebook and GitHub commit history
 
 ## References 
 
